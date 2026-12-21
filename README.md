@@ -12,6 +12,10 @@ npm start
 
 Then open http://localhost:8095. Another port: `node serve.js 8100`.
 
+## Live
+
+https://timvaleriote.github.io/pro-shop-site/ (GitHub Pages from `main`). Pushing to `main` updates it in a minute or two.
+
 ## Before it goes live
 
 - **Contact email**: set `contactEmail` in `site.config.js`. Until then the contact form says messages aren't connected yet.
