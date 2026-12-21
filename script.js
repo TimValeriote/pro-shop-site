@@ -212,5 +212,5 @@
     msg.textContent = 'Your email app should open with the request ready to send.';
   });
 
-  $('#year').textContent = new Date().getFullYear();
+  $$('#year, .year').forEach((el) => { el.textContent = new Date().getFullYear(); });
 })();

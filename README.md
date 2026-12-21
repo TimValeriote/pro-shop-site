@@ -31,4 +31,6 @@ https://timvaleriote.github.io/pro-shop-site/ (GitHub Pages from `main`). Pushin
 - `site.config.js`: settings
 - `images/`: real screenshots from the apps' test runs (demo stores and sample customers), the app icon, and `icons.svg` (Lucide icons plus the app's skate icon)
 - `fonts/`: Barlow and Barlow Condensed (SIL Open Font License)
-- `serve.js`: the local preview server
+- `privacy.html`: the privacy policy; `404.html`: the page-not-found page (its `<base href="/pro-shop-site/">` must change if the site moves to its own domain)
+- `page.js`: small helpers for those two pages
+- `serve.js`: the local preview server (also answers at /pro-shop-site/ and shows the 404 page, like GitHub Pages)
