@@ -1,0 +1,8 @@
+{
+  "name": "pro-shop-site",
+  "private": true,
+  "description": "Marketing website for The Pro Shop",
+  "scripts": {
+    "start": "node serve.js"
+  }
+}
