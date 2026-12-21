@@ -171,7 +171,7 @@
 
   render(false);
 
-  // Pricing buttons pick the licence in the form
+  // Licence buttons pick the topic in the form
   const licence = $('#licence');
   $$('[data-licence]').forEach((a) => a.addEventListener('click', () => { licence.value = a.dataset.licence; }));
 
@@ -181,32 +181,32 @@
   if (email) { link.href = `mailto:${email}`; link.textContent = email; }
   else link.closest('li').hidden = true;
 
-  // Demo request: opens the visitor's email app with the details filled in
+  // Contact form: opens the visitor's email app with the details filled in
   const form = $('#demo-form');
   const msg = $('#form-msg');
   form.addEventListener('submit', (e) => {
     e.preventDefault();
     const data = Object.fromEntries(new FormData(form));
-    const missing = ['name', 'shop', 'email'].filter((k) => !String(data[k] || '').trim());
+    const missing = ['name', 'email'].filter((k) => !String(data[k] || '').trim());
     const badEmail = data.email && !/^\S+@\S+\.\S+$/.test(data.email);
     msg.className = 'form-msg';
     if (missing.length || badEmail) {
       msg.classList.add('warn');
-      msg.textContent = badEmail && !missing.length ? 'That email address doesn\u2019t look right.' : 'Please add your name, shop name and email.';
+      msg.textContent = badEmail && !missing.length ? 'That email address doesn\u2019t look right.' : 'Please add your name and email.';
       const first = form.elements[missing[0] || 'email'];
       first.focus();
       return;
     }
     if (!email) {
       msg.classList.add('warn');
-      msg.textContent = 'Demo requests aren\u2019t connected yet: add a contact email in site.config.js.';
+      msg.textContent = 'Messages aren\u2019t connected yet: add a contact email in site.config.js.';
       return;
     }
     const body = [
-      `Name: ${data.name}`, `Shop: ${data.shop}`, `Email: ${data.email}`, `Phone: ${data.phone || '-'}`,
-      `Stores: ${data.stores}`, `Licence: ${data.licence}`, '', data.message || '',
+      `Name: ${data.name}`, `Email: ${data.email}`, `Shop or rink: ${data.shop || '-'}`,
+      `About: ${data.topic}`, '', data.message || '',
     ].join('\n');
-    location.href = `mailto:${email}?subject=${encodeURIComponent(`Demo request: ${data.shop}`)}&body=${encodeURIComponent(body)}`;
+    location.href = `mailto:${email}?subject=${encodeURIComponent(`The Pro Shop: ${data.topic}`)}&body=${encodeURIComponent(body)}`;
     msg.textContent = 'Your email app should open with the request ready to send.';
   });
 

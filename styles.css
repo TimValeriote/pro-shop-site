@@ -90,6 +90,7 @@ p { margin: 0; }
 }
 .hero .wrap { display: grid; grid-template-columns: 1fr 1.18fr; gap: 48px; align-items: center; }
 .hero h1 { margin-bottom: 22px; }
+.hero h1 span { display: block; }
 .hero .lead { margin-bottom: 34px; }
 .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; }
 .hero-note { margin-top: 22px; font-size: 15px; color: var(--ink-muted); display: flex; gap: 8px; align-items: center; }
@@ -104,7 +105,7 @@ p { margin: 0; }
 
 /* Fact strip */
 .facts { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--bar); }
-.facts ul { list-style: none; margin: 0; padding: 22px 24px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.facts ul { list-style: none; margin: 0 auto; padding: 22px 24px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; justify-items: center; }
 .facts li { display: flex; align-items: center; gap: 12px; font-weight: 600; }
 .facts .icon { color: var(--accent); width: 26px; height: 26px; }
 

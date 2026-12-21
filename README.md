@@ -1,6 +1,6 @@
 # The Pro Shop: website
 
-The public website for The Pro Shop: how it works, features, why it helps, licences, getting started and a demo request form.
+The public website for The Pro Shop: how it works, features, why it helps, licences, getting started and a contact form.
 
 Plain HTML, CSS and JavaScript. No build step and nothing to install.
 
@@ -14,7 +14,7 @@ Then open http://localhost:8095. Another port: `node serve.js 8100`.
 
 ## Before it goes live
 
-- **Contact email**: set `contactEmail` in `site.config.js`. Until then the demo form says requests aren't connected yet.
+- **Contact email**: set `contactEmail` in `site.config.js`. Until then the contact form says messages aren't connected yet.
 - **Pricing**: the three licences (Single store, Store group, Enterprise) say "Contact us for pricing". Their lists of what's included are a draft to check.
 - **On the way** (iPhone, texts, quotes, insights) are plans, not promises. Keep that list honest.
 - The form opens the visitor's email app. A real form service can replace that later.
