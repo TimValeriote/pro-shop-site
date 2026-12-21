@@ -74,14 +74,20 @@ p { margin: 0; }
 }
 .top .wrap { display: flex; align-items: center; gap: 28px; height: 68px; }
 .brand { display: flex; align-items: center; gap: 12px; color: var(--ink); text-decoration: none; font: 700 25px/1 var(--title); }
-.brand img { width: 36px; height: 36px; border-radius: 9px; }
+.brand img { height: 48px; width: auto; }
 .nav { display: flex; gap: 26px; margin-left: auto; }
 .nav a { color: var(--ink-soft); text-decoration: none; font-weight: 500; font-size: 16px; }
 .nav a:hover { color: var(--ink); }
 .menu-btn { display: none; margin-left: auto; background: none; border: 0; color: var(--ink); width: 48px; height: 48px; cursor: pointer; }
 
 /* Hero */
-.hero { padding: 72px 0 40px; overflow: hidden; }
+.hero {
+  padding: 88px 0 72px; overflow: hidden;
+  background:
+    linear-gradient(180deg, rgba(23, 22, 21, 0) 70%, var(--ground)),
+    linear-gradient(90deg, rgba(23, 22, 21, .96) 0%, rgba(23, 22, 21, .88) 42%, rgba(23, 22, 21, .5) 100%),
+    url(images/hero-workshop.jpg) center / cover no-repeat var(--ground);
+}
 .hero .wrap { display: grid; grid-template-columns: 1fr 1.18fr; gap: 48px; align-items: center; }
 .hero h1 { margin-bottom: 22px; }
 .hero .lead { margin-bottom: 34px; }
@@ -293,6 +299,7 @@ figure { margin: 0; }
 /* Contact */
 .contact { display: grid; grid-template-columns: 1fr 1.1fr; gap: 56px; align-items: start; }
 .contact .lead { margin: 18px 0 28px; }
+.contact-logo { width: 150px; margin-bottom: 22px; }
 .form { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-l); padding: 30px; display: grid; gap: 18px; }
 .form .row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .form label { display: grid; gap: 8px; font-weight: 600; font-size: 15px; }
@@ -312,6 +319,7 @@ figure { margin: 0; }
 
 /* Footer */
 .foot { border-top: 1px solid var(--line); background: var(--bar); padding: 40px 0; }
+.foot .brand img { height: 42px; }
 .foot .wrap { display: flex; flex-wrap: wrap; gap: 20px 40px; align-items: center; justify-content: space-between; }
 .foot nav { display: flex; flex-wrap: wrap; gap: 22px; }
 .foot nav a { color: var(--ink-soft); text-decoration: none; font-size: 15px; }
