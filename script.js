@@ -184,6 +184,8 @@
   // Contact form: opens the visitor's email app with the details filled in
   const form = $('#demo-form');
   const msg = $('#form-msg');
+  // No address yet: show a short note instead of a form that can't send
+  if (!email) { form.hidden = true; $('#form-off').hidden = false; }
   form.addEventListener('submit', (e) => {
     e.preventDefault();
     const data = Object.fromEntries(new FormData(form));
