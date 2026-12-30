@@ -18,7 +18,7 @@ https://timvaleriote.github.io/pro-shop-site/ (GitHub Pages from `main`). Pushin
 
 ## Before it goes live
 
-- **Contact email**: set `contactEmail` in `site.config.js`. Until then the contact form says messages aren't connected yet.
+- **Contact email**: set `contactEmail` in `site.config.js`. The form, the site and the privacy page all use it.
 - **Pricing**: the three licences (Single store, Store group, Enterprise) say "Contact us for pricing". Their lists of what's included are a draft to check.
 - **On the way** (iPhone, texts, quotes, insights) are plans, not promises. Keep that list honest.
 - The form opens the visitor's email app. A real form service can replace that later.
